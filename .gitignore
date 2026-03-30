@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# Langchain / Vector DB
+chrome_langchain_db/
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
